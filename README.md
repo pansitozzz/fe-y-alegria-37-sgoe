@@ -38,7 +38,7 @@ La fuente de trabajo es `Procedimiento_M01_Matricula.xlsx`, con hojas **Estructu
 
 ## Semana 14 · Instrumento de Revisión por la Dirección
 
-Esquema de entradas, revisión y salidas vinculado a E01 y E02, con los indicadores de los diez procesos, evidencias de satisfacción (pendientes de aplicación), decisiones y seguimiento. Incluye un formato editable de revisión que permite descargar un registro local o imprimirlo; no transmite ni guarda datos en el sitio. Las entradas y salidas se organizan como propuesta académica con referencia al apartado 9.3 de ISO 21001:2025. No se atribuyen resultados, decisiones ni aprobación reales a la institución.
+Esquema de entradas, revisión y salidas vinculado a E01 y E02, con los indicadores de los diez procesos, evidencias de satisfacción (pendientes de aplicación), decisiones y seguimiento. Incluye una guía informativa de la estructura del documento de revisión (RD-SGOE-01), sin campos de llenado. Las matrices complementarias pueden desplegarse para facilitar la consulta. Las entradas y salidas se organizan como propuesta académica con referencia al apartado 9.3 de ISO 21001:2025. No se atribuyen resultados, decisiones ni aprobación reales a la institución.
 
 ## Publicación
 
