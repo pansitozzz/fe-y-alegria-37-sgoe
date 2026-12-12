@@ -6,17 +6,19 @@ Website único para los trabajos integradores del curso **Sistema de Gestión pa
 
 **https://pansitozzz.github.io/fe-y-alegria-37-sgoe/**
 
-La portada ofrece **tres opciones de acceso**:
+La portada ofrece **cuatro opciones de acceso**:
 
 1. **Trabajo Integrador 1 · Semana 04:** [semana-04.html](https://pansitozzz.github.io/fe-y-alegria-37-sgoe/semana-04.html)
 2. **Trabajo Integrador 2 · Semana 08:** [integrador-2.html](https://pansitozzz.github.io/fe-y-alegria-37-sgoe/integrador-2.html)
 3. **Procedimiento operativo M01 · Semana 11:** [semana-11.html](https://pansitozzz.github.io/fe-y-alegria-37-sgoe/semana-11.html)
 
+4. **Instrumento de Revisión por la Dirección · Semana 14:** [semana-14.html](https://pansitozzz.github.io/fe-y-alegria-37-sgoe/semana-14.html)
+
 Cada trabajo ofrece su propio índice de navegación. No existen enlaces directos entre las semanas: el retorno siempre es a la portada para volver a elegir.
 
 ## Identidad visual
 
-Las cuatro páginas HTML usan **una sola hoja de estilos: `assets/site.css`**. Fondo carbón, rojo institucional, blanco y tonos de gris. Se reutilizan los mismos encabezados, pies, botones, tarjetas y estructuras. No hay temas o paletas independientes para las semanas.
+Las cinco páginas HTML usan **una sola hoja de estilos: `assets/site.css`**. Fondo carbón, rojo institucional, blanco y tonos de gris. Se reutilizan los mismos encabezados, pies, botones, tarjetas y estructuras. No hay temas o paletas independientes para las semanas.
 
 ## Semana 04 · Trabajo Integrador 1
 
@@ -33,6 +35,10 @@ Los datos de las diez fichas se encuentran en `assets/integrador2-data-a.js` y `
 Documenta el procedimiento de matrícula escolar de Fe y Alegría N.º 37, vinculado al proceso misional M01 del mapa de nivel 0. Incluye identificación, objetivo, alcance, nueve pasos, dos decisiones con rutas de subsanación y procedencia, flujograma, documentos, controles, indicador de conformidad (meta propuesta del 100 %), riesgos, articulación con otros procesos y control de versiones.
 
 La fuente de trabajo es `Procedimiento_M01_Matricula.xlsx`, con hojas **Estructura Básica**, **Flujograma M01** y **Control y trazabilidad**. El archivo contiene referencias históricas a la **Semana 09**, conservadas como antecedentes mientras la página se clasifica como **Semana 11**, por indicación del encargo actual. No se exponen datos de estudiantes ni se atribuye aprobación a Dirección.
+
+## Semana 14 · Instrumento de Revisión por la Dirección
+
+Esquema de entradas, revisión y salidas vinculado a E01 y E02, con los indicadores de los diez procesos, evidencias de satisfacción (pendientes de aplicación), decisiones y seguimiento. Incluye un formato editable de revisión que permite descargar un registro local o imprimirlo; no transmite ni guarda datos en el sitio. Las entradas y salidas se organizan como propuesta académica con referencia al apartado 9.3 de ISO 21001:2025. No se atribuyen resultados, decisiones ni aprobación reales a la institución.
 
 ## Publicación
 
