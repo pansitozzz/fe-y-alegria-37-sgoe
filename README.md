@@ -6,7 +6,7 @@ Website único para los trabajos integradores del curso **Sistema de Gestión pa
 
 **https://pansitozzz.github.io/fe-y-alegria-37-sgoe/**
 
-La portada ofrece **cuatro opciones de acceso**:
+La portada ofrece **cinco opciones de acceso**:
 
 1. **Trabajo Integrador 1 · Semana 04:** [semana-04.html](https://pansitozzz.github.io/fe-y-alegria-37-sgoe/semana-04.html)
 2. **Trabajo Integrador 2 · Semana 08:** [integrador-2.html](https://pansitozzz.github.io/fe-y-alegria-37-sgoe/integrador-2.html)
@@ -14,11 +14,13 @@ La portada ofrece **cuatro opciones de acceso**:
 
 4. **Instrumento de Revisión por la Dirección · Semana 14:** [semana-14.html](https://pansitozzz.github.io/fe-y-alegria-37-sgoe/semana-14.html)
 
+5. **Trabajo Integrador 3 · Semana 16:** [semana-16.html](https://pansitozzz.github.io/fe-y-alegria-37-sgoe/semana-16.html)
+
 Cada trabajo ofrece su propio índice de navegación. No existen enlaces directos entre las semanas: el retorno siempre es a la portada para volver a elegir.
 
 ## Identidad visual
 
-Las cinco páginas HTML usan **una sola hoja de estilos: `assets/site.css`**. Fondo carbón, rojo institucional, blanco y tonos de gris. Se reutilizan los mismos encabezados, pies, botones, tarjetas y estructuras. No hay temas o paletas independientes para las semanas.
+Las seis páginas HTML usan **una sola hoja de estilos: `assets/site.css`**. Fondo carbón, rojo institucional, blanco y tonos de gris. Se reutilizan los mismos encabezados, pies, botones, tarjetas y estructuras. No hay temas o paletas independientes para las semanas.
 
 ## Semana 04 · Trabajo Integrador 1
 
@@ -39,6 +41,10 @@ La fuente de trabajo es `Procedimiento_M01_Matricula.xlsx`, con hojas **Estructu
 ## Semana 14 · Instrumento de Revisión por la Dirección
 
 Esquema de entradas, revisión y salidas vinculado a E01 y E02, con los indicadores de los diez procesos, evidencias de satisfacción (pendientes de aplicación), decisiones y seguimiento. Incluye una guía informativa de la estructura del documento de revisión (RD-SGOE-01), sin campos de llenado. Las matrices complementarias pueden desplegarse para facilitar la consulta. Las entradas y salidas se organizan como propuesta académica con referencia al apartado 9.3 de ISO 21001:2025. No se atribuyen resultados, decisiones ni aprobación reales a la institución.
+
+## Semana 16 · Trabajo Integrador 3
+
+Integra los cinco componentes de la consigna: diez fichas completas, procedimiento M01 con flujo e indicador, instrumento de satisfacción estudiantil (9 ítems y una pregunta abierta), revisión por la Dirección y matriz de seis acciones propuestas con seguimiento PHVA. No recopila datos de estudiantes ni presenta resultados simulados. Se complementó Semana 04 con el inventario explícito de nivel cero.
 
 ## Publicación
 
